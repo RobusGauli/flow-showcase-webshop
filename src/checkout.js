@@ -3,8 +3,7 @@
 var UNIT_PRICE = 5.0;
 
 function checkoutTotal(quantity) {
-  // BUG: total ignores quantity
-  return UNIT_PRICE;
+  return UNIT_PRICE * quantity;
 }
 
 if (typeof module !== "undefined") module.exports = { UNIT_PRICE, checkoutTotal };
